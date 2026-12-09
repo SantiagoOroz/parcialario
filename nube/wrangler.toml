@@ -1,0 +1,12 @@
+name = "parcialario-sync"
+main = "src/index.js"
+compatibility_date = "2025-09-01"
+account_id = "TU_ACCOUNT_ID"
+
+# Un valor por dispositivo (clave "dev:<id>"): el código PARC1 de su progreso.
+[[kv_namespaces]]
+binding = "PROGRESO"
+id = "TU_KV_ID"
+
+# Secreto (no va acá): SYNC_TOKEN. Se carga con `npx wrangler secret put SYNC_TOKEN`.
+# El mismo valor está en ../clave-sync.txt (la copia de la compu lo incluye al armarse con build.py).
