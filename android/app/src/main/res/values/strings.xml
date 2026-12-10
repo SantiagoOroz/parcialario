@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Parcialario</string>
+    <string name="w_hoy_nombre">Parcialario · Hoy</string>
+    <string name="w_hoy_desc">Racha, repasos para hoy, meta del día y nivel. Un toque para repasar.</string>
+    <string name="w_mini_nombre">Parcialario · Racha</string>
+    <string name="w_mini_desc">Tu racha y los repasos de hoy, en chiquito.</string>
+    <string name="w_tarjeta_nombre">Parcialario · Tarjeta de repaso</string>
+    <string name="w_tarjeta_desc">Una pregunta de lo que ya estudiaste. Pensá la respuesta y después dala vuelta.</string>
+</resources>

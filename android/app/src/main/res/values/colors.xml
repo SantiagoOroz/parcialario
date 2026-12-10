@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_bg">#1B2340</color>
+    <!-- widgets: mismos colores que el logo -->
+    <color name="w_fondo">#FF1B2340</color>
+    <color name="w_tarjeta">#26FFFFFF</color>
+    <color name="w_texto">#FFF6F7FB</color>
+    <color name="w_suave">#FFAEB6D3</color>
+    <color name="w_azul">#FF7F97FF</color>
+    <color name="w_naranja">#FFF19A52</color>
+</resources>
