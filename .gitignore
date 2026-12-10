@@ -1,0 +1,9 @@
+clave-*.txt
+Parcialario.html
+*.apk
+build/
+.gradle/
+local.properties
+node_modules/
+.wrangler/
+.dev.vars
